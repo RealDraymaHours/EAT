@@ -1,0 +1,3 @@
+func();
+instance_destroy();
+
